@@ -16,8 +16,7 @@
     "url": "git+https://github.com/beyonk/async-script-loader.git"
   },
   "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org"
+    "access": "public"
   },
   "type": "module",
   "exports": {
